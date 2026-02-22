@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">SKILLEARN</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="skillearn_logo">SKILLEARN Logo</string>
+    <string name="skillearn">SKILLEARN</string>
+    <string name="real_skills_for_real_life">Real Skills for Real Life</string>
+    <string name="welcome">Welcome</string>
+    <string name="don_t_have_an_account_register">Don\'t have an account? Register</string>
+    <string name="login">Login</string>
+    <string name="password">Password</string>
+    <string name="email">Email</string>
+    <string name="register">Register</string>
+    <string name="full_name">Full Name</string>
+    <string name="phone">Phone</string>
+    <string name="re_enter_password">Re-enter Password</string>
+    <string name="already_have_an_account_login">Already have an account? Login</string>
+    <string name="explore_courses">Explore Courses</string>
+</resources>
